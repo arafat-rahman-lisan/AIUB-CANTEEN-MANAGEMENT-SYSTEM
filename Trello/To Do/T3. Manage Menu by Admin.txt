@@ -1,0 +1,1 @@
+As an admin, I want to manage menu so that I can control pricing & availability.
