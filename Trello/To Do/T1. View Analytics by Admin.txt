@@ -1,0 +1,1 @@
+As an admin, I want to view analytics so that I can make data driven decisions.
